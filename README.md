@@ -4,8 +4,6 @@ A maximized Tkinter window showing Earth with the **real current sunlight**:
 the daylit hemisphere, the moving terminator, and the point on Earth where the
 Sun is directly overhead right now.
 
-![Live Earth](screenshot.png)
-
 No location access, API key, or network connection is required at runtime.
 
 ## Run it
@@ -101,3 +99,9 @@ this project.
 - If the textures are missing or unreadable, a dialog points at the missing
   file; an unexpected startup error is also written to `live_earth_error.log`
   next to the script.
+
+---
+
+Built with **DeepSeek Harness** and the DeepSeek Flash coding agent.
+
+[![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
