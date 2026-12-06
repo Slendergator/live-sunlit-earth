@@ -67,6 +67,7 @@ assets/earth_night_2048.jpg  NASA Black Marble night lights
 tests/test_live_earth.py     headless checks for solar math, projection, renderer
 requirements.txt
 run_live_earth.bat
+LICENSE
 ```
 
 The first launch after deleting Python's `__pycache__` directory may spend a
@@ -99,6 +100,11 @@ this project.
 - If the textures are missing or unreadable, a dialog points at the missing
   file; an unexpected startup error is also written to `live_earth_error.log`
   next to the script.
+
+## License
+
+This project is released into the public domain under
+[The Unlicense](LICENSE).
 
 ---
 

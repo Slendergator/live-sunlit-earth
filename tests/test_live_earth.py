@@ -1,6 +1,6 @@
 """Headless checks for Live Earth's solar math, projection and renderer.
 
-Run from the live_earth folder:
+Run from the repository root:
     python -m unittest discover -s tests -v
 """
 

@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+live_earth_error.log
+.venv/
+venv/
